@@ -1,0 +1,21 @@
+// Basic ESLint config for React JSX
+// You can extend as needed
+export default [
+  {
+    ignores: ["dist/**"]
+  },
+  {
+    files: ["**/*.{js,jsx}"],
+    languageOptions: {
+      ecmaVersion: 2022,
+      sourceType: "module"
+    },
+    plugins: {
+      react: require("eslint-plugin-react")
+    },
+    rules: {
+      "react/jsx-uses-react": "off",
+      "react/react-in-jsx-scope": "off"
+    }
+  }
+];
